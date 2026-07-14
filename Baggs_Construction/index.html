@@ -1,0 +1,1269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Daniel S. Baggs Construction | General Contractor in Ahwahnee, CA</title>
+  <meta
+    name="description"
+    content="Daniel S. Baggs Construction provides general building and residential remodeling services in Ahwahnee, California, including kitchens, bathrooms, basements, additions, and whole-home remodeling."
+  />
+
+  <style>
+    :root {
+      --black: #080808;
+      --black-soft: #111111;
+      --black-card: #151515;
+      --white: #ffffff;
+      --off-white: #f4f1eb;
+      --gold: #d99a31;
+      --gold-dark: #a96e16;
+      --gray: #b7b7b7;
+      --line: rgba(255, 255, 255, 0.12);
+      --shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+      --radius-lg: 28px;
+      --radius-md: 18px;
+      --radius-sm: 12px;
+      --max-width: 1200px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+      background: var(--black);
+      color: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    img,
+    svg {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    .container {
+      width: min(calc(100% - 32px), var(--max-width));
+      margin-inline: auto;
+    }
+
+    .section {
+      padding: 92px 0;
+    }
+
+    .section-header {
+      margin-bottom: 36px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+      color: var(--gold);
+      font-size: 0.78rem;
+      font-weight: 900;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 34px;
+      height: 3px;
+      border-radius: 999px;
+      background: var(--gold);
+    }
+
+    .section-title {
+      max-width: 830px;
+      font-size: clamp(2.2rem, 5vw, 4rem);
+      line-height: 1.03;
+      letter-spacing: -0.05em;
+    }
+
+    .section-copy {
+      max-width: 760px;
+      margin-top: 18px;
+      color: var(--gray);
+      font-size: 1.05rem;
+    }
+
+    .site-header {
+      position: fixed;
+      inset: 0 0 auto 0;
+      z-index: 100;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      background: rgba(8, 8, 8, 0.85);
+      backdrop-filter: blur(16px);
+    }
+
+    .nav-wrap {
+      min-height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 46px;
+      height: 46px;
+      flex: 0 0 46px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(217, 154, 49, 0.5);
+      border-radius: 14px;
+      background: linear-gradient(145deg, #1e1e1e, #0a0a0a);
+      color: var(--gold);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.4);
+    }
+
+    .brand-text {
+      display: grid;
+      min-width: 0;
+      line-height: 1.05;
+    }
+
+    .brand-name {
+      font-weight: 950;
+      letter-spacing: -0.025em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-subtitle {
+      margin-top: 5px;
+      color: var(--gold);
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-weight: 800;
+    }
+
+    .nav-links a {
+      color: #e8e8e8;
+      transition: 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .nav-call,
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      border: 0;
+      border-radius: 999px;
+      padding: 14px 21px;
+      font-weight: 900;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+
+    .nav-call,
+    .btn-primary {
+      background: var(--gold);
+      color: #090909;
+      box-shadow: 0 12px 28px rgba(217, 154, 49, 0.2);
+    }
+
+    .nav-call:hover,
+    .btn-primary:hover {
+      background: #efb44e;
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      color: var(--white);
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      background: rgba(0, 0, 0, 0.35);
+      backdrop-filter: blur(8px);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    .menu-button {
+      display: none;
+      width: 46px;
+      height: 46px;
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 14px;
+      background: #151515;
+      color: var(--white);
+      cursor: pointer;
+    }
+
+    .hero {
+      min-height: 100svh;
+      position: relative;
+      display: flex;
+      align-items: flex-end;
+      overflow: hidden;
+      background:
+        linear-gradient(90deg, rgba(0,0,0,.93) 0%, rgba(0,0,0,.72) 36%, rgba(0,0,0,.24) 68%, rgba(0,0,0,.12) 100%),
+        linear-gradient(0deg, rgba(0,0,0,.9) 0%, rgba(0,0,0,.12) 48%, rgba(0,0,0,.25) 100%),
+        url("daniel-baggs-cover.png") center center / cover no-repeat;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      height: 180px;
+      background: linear-gradient(transparent, var(--black));
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 165px 0 112px;
+      width: min(100%, 820px);
+    }
+
+    .hero-kicker {
+      color: var(--gold);
+      font-size: 0.85rem;
+      font-weight: 950;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      max-width: 800px;
+      font-size: clamp(3.2rem, 8vw, 7rem);
+      line-height: 0.92;
+      letter-spacing: -0.065em;
+      text-wrap: balance;
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+    }
+
+    .hero-copy {
+      max-width: 690px;
+      margin-top: 26px;
+      color: #e2e2e2;
+      font-size: clamp(1.05rem, 2vw, 1.25rem);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 32px;
+    }
+
+    .hero-facts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 32px;
+    }
+
+    .hero-fact {
+      padding: 10px 14px;
+      border: 1px solid rgba(255,255,255,.2);
+      border-radius: 999px;
+      color: #f2f2f2;
+      background: rgba(0,0,0,.35);
+      backdrop-filter: blur(8px);
+      font-size: 0.9rem;
+      font-weight: 800;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+    }
+
+    .black-card {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(145deg, #1a1a1a, #101010);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 26px;
+      color: var(--white);
+      box-shadow: var(--shadow);
+      transition: 0.22s ease;
+    }
+
+    .black-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(217, 154, 49, 0.5);
+    }
+
+    .black-card::after {
+      content: "";
+      position: absolute;
+      width: 150px;
+      height: 150px;
+      right: -80px;
+      bottom: -90px;
+      border-radius: 50%;
+      background: rgba(217, 154, 49, 0.08);
+    }
+
+    .service-number {
+      color: var(--gold);
+      font-size: 0.78rem;
+      font-weight: 950;
+      letter-spacing: 0.15em;
+      margin-bottom: 24px;
+    }
+
+    .service-card h3 {
+      font-size: 1.2rem;
+      line-height: 1.18;
+      margin-bottom: 11px;
+    }
+
+    .service-card p,
+    .black-card p {
+      color: var(--gray);
+    }
+
+    .about-grid,
+    .credentials-grid,
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .panel {
+      background: var(--black-card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 38px;
+      box-shadow: var(--shadow);
+    }
+
+    .panel h3 {
+      margin-bottom: 16px;
+      font-size: 1.6rem;
+      letter-spacing: -0.03em;
+    }
+
+    .panel p {
+      color: var(--gray);
+    }
+
+    .details-list,
+    .steps-list,
+    .contact-list {
+      display: grid;
+      gap: 16px;
+      margin-top: 26px;
+    }
+
+    .details-list li,
+    .steps-list li,
+    .contact-list li {
+      list-style: none;
+      display: flex;
+      align-items: flex-start;
+      gap: 13px;
+    }
+
+    .bullet {
+      width: 30px;
+      height: 30px;
+      flex: 0 0 30px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      color: #0a0a0a;
+      background: var(--gold);
+      font-weight: 950;
+      margin-top: 1px;
+    }
+
+    .detail-label {
+      color: var(--gold);
+      font-weight: 900;
+    }
+
+    .credential-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .credential-row:last-child {
+      border-bottom: 0;
+    }
+
+    .credential-row span {
+      color: var(--gray);
+    }
+
+    .credential-row strong {
+      max-width: 58%;
+      text-align: right;
+    }
+
+    .location {
+      position: relative;
+      overflow: hidden;
+      min-height: 430px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background:
+        linear-gradient(120deg, rgba(0,0,0,.9), rgba(0,0,0,.55)),
+        radial-gradient(circle at 80% 25%, rgba(217,154,49,.2), transparent 35%),
+        #101010;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 44px;
+      box-shadow: var(--shadow);
+    }
+
+    .location::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      opacity: 0.12;
+      background:
+        linear-gradient(35deg, transparent 48%, #fff 49% 50%, transparent 51%),
+        linear-gradient(-25deg, transparent 46%, #fff 47% 48%, transparent 49%);
+      background-size: 120px 120px, 160px 160px;
+    }
+
+    .location > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .location h3 {
+      max-width: 660px;
+      font-size: clamp(2.4rem, 5vw, 4.6rem);
+      line-height: 0.98;
+      letter-spacing: -0.05em;
+    }
+
+    .location p {
+      max-width: 620px;
+      margin-top: 18px;
+      color: var(--gray);
+    }
+
+    .address-card {
+      display: inline-grid;
+      gap: 4px;
+      max-width: 470px;
+      margin-top: 28px;
+      padding: 19px 21px;
+      border: 1px solid rgba(255,255,255,.14);
+      border-radius: 16px;
+      background: rgba(255,255,255,.05);
+    }
+
+    .address-card strong {
+      color: var(--gold);
+    }
+
+    .faq {
+      display: grid;
+      gap: 12px;
+    }
+
+    .faq-item {
+      overflow: hidden;
+      background: var(--black-card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+    }
+
+    .faq-question {
+      width: 100%;
+      border: 0;
+      color: var(--white);
+      background: transparent;
+      padding: 20px 22px;
+      text-align: left;
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      font-weight: 900;
+      cursor: pointer;
+    }
+
+    .faq-question span:last-child {
+      color: var(--gold);
+      font-size: 1.45rem;
+      transition: 0.2s ease;
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.25s ease;
+    }
+
+    .faq-answer p {
+      padding: 0 22px 22px;
+      color: var(--gray);
+    }
+
+    .faq-item.open .faq-answer {
+      max-height: 220px;
+    }
+
+    .faq-item.open .faq-question span:last-child {
+      transform: rotate(45deg);
+    }
+
+    .cta-band {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+      padding: 44px;
+      border: 1px solid rgba(217,154,49,.45);
+      border-radius: var(--radius-lg);
+      background: linear-gradient(145deg, #1b1b1b, #0b0b0b);
+      box-shadow: var(--shadow);
+    }
+
+    .cta-band h2 {
+      max-width: 720px;
+      font-size: clamp(2rem, 4vw, 3.4rem);
+      line-height: 1;
+      letter-spacing: -0.045em;
+    }
+
+    footer {
+      margin-top: 90px;
+      border-top: 1px solid var(--line);
+      background: #050505;
+      padding: 52px 0 26px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr 0.8fr;
+      gap: 40px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .footer-title {
+      margin-bottom: 12px;
+      font-weight: 950;
+    }
+
+    .footer-grid p,
+    .footer-grid a {
+      color: var(--gray);
+    }
+
+    .footer-links {
+      display: grid;
+      gap: 8px;
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding-top: 22px;
+      color: #818181;
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 1050px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .about-grid,
+      .credentials-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 860px) {
+      .menu-button {
+        display: grid;
+        place-items: center;
+      }
+
+      .nav-links {
+        position: absolute;
+        top: 88px;
+        left: 16px;
+        right: 16px;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+        padding: 18px;
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        background: #111111;
+        box-shadow: var(--shadow);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .nav-links a {
+        padding: 12px 10px;
+        border-radius: 10px;
+      }
+
+      .nav-call {
+        display: none;
+      }
+
+      .hero {
+        min-height: 900px;
+        align-items: flex-end;
+        background:
+          linear-gradient(0deg, rgba(0,0,0,.95) 0%, rgba(0,0,0,.68) 45%, rgba(0,0,0,.2) 100%),
+          url("daniel-baggs-cover.png") center center / cover no-repeat;
+      }
+
+      .hero-content {
+        padding-top: 210px;
+      }
+
+      .cta-band {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        width: min(calc(100% - 22px), var(--max-width));
+      }
+
+      .section {
+        padding: 68px 0;
+      }
+
+      .hero {
+        min-height: 820px;
+        background-position: 58% center;
+      }
+
+      .hero h1 {
+        font-size: clamp(3rem, 15vw, 4.8rem);
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .panel,
+      .location,
+      .cta-band {
+        padding: 27px;
+      }
+
+      .credential-row {
+        flex-direction: column;
+        gap: 4px;
+      }
+
+      .credential-row strong {
+        max-width: none;
+        text-align: left;
+      }
+
+      .brand-name {
+        max-width: 210px;
+      }
+
+      .brand-subtitle {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Daniel S. Baggs Construction home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="27" height="27" viewBox="0 0 24 24" fill="none">
+            <path d="M3 11.5 12 4l9 7.5" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M5.5 10.5V20h13v-9.5" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/>
+            <path d="M9.5 20v-6h5v6" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/>
+          </svg>
+        </span>
+
+        <span class="brand-text">
+          <span class="brand-name">Daniel S. Baggs Construction</span>
+          <span class="brand-subtitle">General Building Contractor</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#about">Business</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#location">Location</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="nav-call" href="tel:+15596769410">Call (559) 676-9410</a>
+
+      <button class="menu-button" id="menuButton" type="button" aria-label="Open navigation" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-kicker">Ahwahnee, California</div>
+
+          <h1>
+            Quality construction.
+            <span>Built to last.</span>
+          </h1>
+
+          <p class="hero-copy">
+            Daniel S. Baggs Construction is an Ahwahnee-based general building business
+            serving customers who are planning residential remodeling, additions, and
+            whole-home improvement projects.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="tel:+15596769410">Call About a Project</a>
+            <a
+              class="btn btn-secondary"
+              href="https://www.google.com/maps/search/?api=1&query=44125+Road+628+Ahwahnee+CA+93601"
+              target="_blank"
+              rel="noopener"
+            >
+              View Location
+            </a>
+          </div>
+
+          <div class="hero-facts">
+            <span class="hero-fact">General Building</span>
+            <span class="hero-fact">California License #988128</span>
+            <span class="hero-fact">Ahwahnee, CA</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">Services</div>
+          <h2 class="section-title">Residential remodeling and construction services.</h2>
+          <p class="section-copy">
+            The existing business listing identifies five primary project categories.
+            Customers should call directly to confirm the exact scope, availability,
+            and scheduling for a specific project.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="black-card service-card">
+            <div class="service-number">01</div>
+            <h3>Kitchen Remodeling</h3>
+            <p>
+              Kitchen renovation and improvement work focused on layout, functionality,
+              finishes, and the overall use of the space.
+            </p>
+          </article>
+
+          <article class="black-card service-card">
+            <div class="service-number">02</div>
+            <h3>Bathroom Remodeling</h3>
+            <p>
+              Bathroom remodeling for homeowners seeking updated fixtures, surfaces,
+              layouts, and more practical daily use.
+            </p>
+          </article>
+
+          <article class="black-card service-card">
+            <div class="service-number">03</div>
+            <h3>Basement Remodeling</h3>
+            <p>
+              Basement improvement work intended to help convert unfinished or outdated
+              areas into cleaner and more usable interior space.
+            </p>
+          </article>
+
+          <article class="black-card service-card">
+            <div class="service-number">04</div>
+            <h3>Whole-Home Remodeling</h3>
+            <p>
+              Coordinated renovation work across multiple rooms or major areas of a home
+              as part of a larger improvement plan.
+            </p>
+          </article>
+
+          <article class="black-card service-card">
+            <div class="service-number">05</div>
+            <h3>Home Additions</h3>
+            <p>
+              Construction support for homeowners considering additional living area,
+              room expansions, or other additions to an existing property.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">Business information</div>
+          <h2 class="section-title">Daniel S. Baggs Construction.</h2>
+          <p class="section-copy">
+            The public business information currently available identifies Daniel Shane
+            Baggs as the owner of an Ahwahnee-based California general building business.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="panel">
+            <h3>Company details</h3>
+            <p>
+              Daniel S. Baggs Construction is associated with residential general building
+              and remodeling work. The business is listed as a sole ownership operating
+              from Ahwahnee, California.
+            </p>
+
+            <ul class="details-list">
+              <li>
+                <span class="bullet">✓</span>
+                <div>
+                  <div class="detail-label">Business name</div>
+                  Daniel S. Baggs Construction
+                </div>
+              </li>
+
+              <li>
+                <span class="bullet">✓</span>
+                <div>
+                  <div class="detail-label">Owner</div>
+                  Daniel Shane Baggs
+                </div>
+              </li>
+
+              <li>
+                <span class="bullet">✓</span>
+                <div>
+                  <div class="detail-label">Business structure</div>
+                  Sole ownership
+                </div>
+              </li>
+
+              <li>
+                <span class="bullet">✓</span>
+                <div>
+                  <div class="detail-label">Primary classification</div>
+                  General Building
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <article class="panel">
+            <h3>Starting a project</h3>
+            <p>
+              Prospective customers can contact the business directly to discuss the
+              property location, the type of work they are considering, and possible
+              next steps.
+            </p>
+
+            <ul class="steps-list">
+              <li>
+                <span class="bullet">1</span>
+                <div>
+                  <div class="detail-label">Describe the work</div>
+                  Explain whether the project involves a kitchen, bathroom, basement,
+                  addition, or a larger whole-home remodel.
+                </div>
+              </li>
+
+              <li>
+                <span class="bullet">2</span>
+                <div>
+                  <div class="detail-label">Share the project location</div>
+                  Provide the property address or general service area so availability
+                  can be discussed.
+                </div>
+              </li>
+
+              <li>
+                <span class="bullet">3</span>
+                <div>
+                  <div class="detail-label">Discuss timing and scope</div>
+                  Share the desired schedule, known measurements, photos, and other
+                  information that may help explain the project.
+                </div>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="credentials">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">Credentials</div>
+          <h2 class="section-title">License, bond, and insurance details.</h2>
+          <p class="section-copy">
+            The following information reflects the existing public listing supplied for
+            this prototype. These details should be confirmed directly with the business
+            and the appropriate California records before final publication.
+          </p>
+        </div>
+
+        <div class="credentials-grid">
+          <article class="panel">
+            <h3>California license information</h3>
+
+            <div class="credential-row">
+              <span>License number</span>
+              <strong>988128</strong>
+            </div>
+
+            <div class="credential-row">
+              <span>Status shown</span>
+              <strong>Active</strong>
+            </div>
+
+            <div class="credential-row">
+              <span>State</span>
+              <strong>California</strong>
+            </div>
+
+            <div class="credential-row">
+              <span>License type</span>
+              <strong>General Building</strong>
+            </div>
+
+            <div class="credential-row">
+              <span>Business type</span>
+              <strong>Sole Ownership</strong>
+            </div>
+          </article>
+
+          <article class="panel">
+            <h3>Bond and workers' compensation</h3>
+
+            <div class="credential-row">
+              <span>Bond agent shown</span>
+              <strong>Business Alliance Insurance Company</strong>
+            </div>
+
+            <div class="credential-row">
+              <span>Bond value shown</span>
+              <strong>$15,000</strong>
+            </div>
+
+            <div class="credential-row">
+              <span>Workers' compensation provider shown</span>
+              <strong>State Compensation Insurance Fund</strong>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="location">
+      <div class="container">
+        <article class="location">
+          <div>
+            <div class="eyebrow">Business location</div>
+            <h3>Based in Ahwahnee, California.</h3>
+            <p>
+              Contact the business directly to confirm the current service area and whether
+              a particular property or project location can be accommodated.
+            </p>
+
+            <div class="address-card">
+              <strong>Listed business address</strong>
+              <span>44125 Road 628</span>
+              <span>Ahwahnee, CA 93601</span>
+            </div>
+          </div>
+
+          <div style="margin-top: 30px;">
+            <a
+              class="btn btn-primary"
+              href="https://www.google.com/maps/search/?api=1&query=44125+Road+628+Ahwahnee+CA+93601"
+              target="_blank"
+              rel="noopener"
+            >
+              Open in Maps
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">Contact</div>
+          <h2 class="section-title">Discuss your construction project directly.</h2>
+          <p class="section-copy">
+            Call or text Daniel S. Baggs Construction with the project location,
+            the type of work being considered, and any available timing information.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <article class="panel">
+            <h3>Business contact information</h3>
+
+            <ul class="contact-list">
+              <li>
+                <span class="bullet">☎</span>
+                <div>
+                  <div class="detail-label">Phone</div>
+                  <a href="tel:+15596769410">(559) 676-9410</a>
+                </div>
+              </li>
+
+              <li>
+                <span class="bullet">⌖</span>
+                <div>
+                  <div class="detail-label">Address</div>
+                  44125 Road 628<br />
+                  Ahwahnee, CA 93601
+                </div>
+              </li>
+            </ul>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="tel:+15596769410">Call Now</a>
+              <a class="btn btn-secondary" href="sms:+15596769410">Send a Text</a>
+            </div>
+          </article>
+
+          <article class="panel">
+            <h3>Information to have ready</h3>
+
+            <ul class="details-list">
+              <li>
+                <span class="bullet">✓</span>
+                <div>The address or general location of the proposed project.</div>
+              </li>
+
+              <li>
+                <span class="bullet">✓</span>
+                <div>The type of remodeling, addition, or construction work being considered.</div>
+              </li>
+
+              <li>
+                <span class="bullet">✓</span>
+                <div>Any desired start date, completion target, or timing limitations.</div>
+              </li>
+
+              <li>
+                <span class="bullet">✓</span>
+                <div>Photos, measurements, plans, or other details that may explain the scope.</div>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">Frequently asked questions</div>
+          <h2 class="section-title">Basic information for prospective customers.</h2>
+        </div>
+
+        <div class="faq">
+          <article class="faq-item">
+            <button class="faq-question" type="button">
+              <span>What types of projects are currently listed?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Kitchen remodeling, bathroom remodeling, basement remodeling,
+                whole-home remodeling, and home additions are currently identified.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-question" type="button">
+              <span>Where is the business located?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                The listed business address is 44125 Road 628, Ahwahnee, California 93601.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-question" type="button">
+              <span>How can I ask about a construction project?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Call or text (559) 676-9410 and provide the project location,
+                the type of work being considered, and any known timing details.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 20px;">
+      <div class="container">
+        <div class="cta-band">
+          <h2>Planning a remodel or addition in the Ahwahnee area?</h2>
+          <a class="btn btn-primary" href="tel:+15596769410">Call (559) 676-9410</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-title">Daniel S. Baggs Construction</div>
+          <p>
+            General building and residential remodeling services based in
+            Ahwahnee, California.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-title">Website</div>
+          <div class="footer-links">
+            <a href="#services">Services</a>
+            <a href="#about">Business</a>
+            <a href="#credentials">Credentials</a>
+            <a href="#location">Location</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-title">Contact</div>
+          <div class="footer-links">
+            <a href="tel:+15596769410">(559) 676-9410</a>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=44125+Road+628+Ahwahnee+CA+93601"
+              target="_blank"
+              rel="noopener"
+            >
+              44125 Road 628<br />
+              Ahwahnee, CA 93601
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="year"></span> Daniel S. Baggs Construction.</span>
+        
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuButton = document.getElementById("menuButton");
+    const navLinks = document.getElementById("navLinks");
+
+    menuButton.addEventListener("click", () => {
+      const menuIsOpen = navLinks.classList.toggle("open");
+      menuButton.setAttribute("aria-expanded", String(menuIsOpen));
+    });
+
+    navLinks.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuButton.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    document.querySelectorAll(".faq-question").forEach((button) => {
+      button.addEventListener("click", () => {
+        button.closest(".faq-item").classList.toggle("open");
+      });
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
